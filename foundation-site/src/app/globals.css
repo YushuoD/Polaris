@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sand-50: #faf8f5;
+  --color-sand-100: #f3efe8;
+  --color-sand-200: #e8e0d4;
+  --color-sand-300: #d4c8b5;
+  --color-sand-400: #bfad96;
+  --color-sand-500: #a99577;
+  --color-sand-600: #8d7a5e;
+  --color-sand-700: #71614b;
+  --color-sand-800: #5a4e3d;
+  --color-sand-900: #3e3629;
+
+  --color-forest-50: #f0f5f1;
+  --color-forest-100: #dce8de;
+  --color-forest-200: #b8d1bd;
+  --color-forest-300: #8db896;
+  --color-forest-400: #5f9a6a;
+  --color-forest-500: #3d7a49;
+  --color-forest-600: #2d6137;
+  --color-forest-700: #224b2a;
+  --color-forest-800: #1a3a21;
+  --color-forest-900: #0f2514;
+
+  --color-sky-50: #f0f7fb;
+  --color-sky-100: #dceef6;
+  --color-sky-200: #b8dced;
+  --color-sky-300: #87c4df;
+  --color-sky-400: #56a8cd;
+  --color-sky-500: #3389b2;
+  --color-sky-600: #266d90;
+  --color-sky-700: #1d5472;
+  --color-sky-800: #163f56;
+  --color-sky-900: #0e2a3a;
+
+  --color-terracotta-50: #fdf5f0;
+  --color-terracotta-100: #fbe8da;
+  --color-terracotta-200: #f5ccb0;
+  --color-terracotta-300: #eeab80;
+  --color-terracotta-400: #e58a50;
+  --color-terracotta-500: #d47030;
+  --color-terracotta-600: #b55a24;
+  --color-terracotta-700: #8f461d;
+  --color-terracotta-800: #6d3618;
+  --color-terracotta-900: #4a2510;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-hand: "Caveat", cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-sand-900);
+  background: var(--color-sand-50);
+}
+
+::selection {
+  background: var(--color-forest-200);
+  color: var(--color-forest-900);
+}
