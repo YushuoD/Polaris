@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundation Demo | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="scripts/app.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">●</span>
+        <span data-i18n="brand.name">Aurora Foundation</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="pages/membership.html" data-nav="membership" data-i18n="nav.membership">Membership</a>
+        <a href="pages/donate.html" data-nav="donate" data-i18n="nav.donate">Donate</a>
+        <a href="pages/media.html" data-nav="media" data-i18n="nav.media">Media</a>
+        <a href="pages/programs.html" data-nav="programs" data-i18n="nav.programs">Programs</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="zh">中</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-video" id="top">
+      <video class="hero-video__media" autoplay muted loop playsinline>
+        <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video__overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow" data-i18n="hero.eyebrow">501(c)(3) Non-Profit Demo</p>
+        <h1 data-i18n="hero.title">Growing impact through community, stewardship, and care.</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">This draft demonstrates the structure for membership log-ins, donation channels, media assets, multilingual content, and responsive storytelling.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="pages/donate.html" data-i18n="hero.ctaDonate">Support the Mission</a>
+          <a class="btn btn-ghost" href="pages/membership.html" data-i18n="hero.ctaMember">Member Sign-In</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="features.title">Core Platform Modules</h2>
+          <p data-i18n="features.subtitle">A minimal, elegant base architecture ready for future backend integration.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <p class="card-kicker" data-i18n="features.card1.kicker">Membership</p>
+            <h3 data-i18n="features.card1.title">Login, profiles, and role permissions</h3>
+            <p data-i18n="features.card1.desc">Secure access points for supporters, volunteers, and staff with account-level dashboards.</p>
+            <a href="pages/membership.html" class="card-link" data-i18n="features.card1.link">View skeleton</a>
+          </article>
+          <article class="card">
+            <p class="card-kicker" data-i18n="features.card2.kicker">Donations</p>
+            <h3 data-i18n="features.card2.title">Multi-channel giving workflows</h3>
+            <p data-i18n="features.card2.desc">Placeholder pathways for one-time gifts, recurring donations, and institutional sponsorships.</p>
+            <a href="pages/donate.html" class="card-link" data-i18n="features.card2.link">View skeleton</a>
+          </article>
+          <article class="card">
+            <p class="card-kicker" data-i18n="features.card3.kicker">Media</p>
+            <h3 data-i18n="features.card3.title">Asset management and publishing</h3>
+            <p data-i18n="features.card3.desc">Organize photos, videos, and campaign materials in a central multimedia library.</p>
+            <a href="pages/media.html" class="card-link" data-i18n="features.card3.link">View skeleton</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-map">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="map.title">Interactive Story Map</h2>
+          <p data-i18n="map.subtitle">Inspired by hand-drawn cartography: hover to preview each location, click to explore its page.</p>
+        </div>
+
+        <div class="drawn-map" role="img" aria-label="Interactive hand-drawn style map">
+          <a class="map-pin" style="--x: 16%; --y: 30%;" href="pages/programs.html#garden">
+            <span class="map-pin__dot" aria-hidden="true"></span>
+            <span class="map-pin__label" data-i18n="map.pin1.title">Learning Garden</span>
+            <span class="map-pin__tooltip">
+              <strong data-i18n="map.pin1.title">Learning Garden</strong>
+              <small data-i18n="map.pin1.desc">Weekly workshops in food, ecology, and family wellness.</small>
+            </span>
+          </a>
+
+          <a class="map-pin" style="--x: 42%; --y: 56%;" href="pages/programs.html#studio">
+            <span class="map-pin__dot" aria-hidden="true"></span>
+            <span class="map-pin__label" data-i18n="map.pin2.title">Arts Studio</span>
+            <span class="map-pin__tooltip">
+              <strong data-i18n="map.pin2.title">Arts Studio</strong>
+              <small data-i18n="map.pin2.desc">Community storytelling, youth media, and cultural preservation.</small>
+            </span>
+          </a>
+
+          <a class="map-pin" style="--x: 67%; --y: 38%;" href="pages/programs.html#habitat">
+            <span class="map-pin__dot" aria-hidden="true"></span>
+            <span class="map-pin__label" data-i18n="map.pin3.title">Habitat Zone</span>
+            <span class="map-pin__tooltip">
+              <strong data-i18n="map.pin3.title">Habitat Zone</strong>
+              <small data-i18n="map.pin3.desc">Biodiversity restoration and citizen science initiatives.</small>
+            </span>
+          </a>
+
+          <a class="map-pin" style="--x: 83%; --y: 68%;" href="pages/programs.html#center">
+            <span class="map-pin__dot" aria-hidden="true"></span>
+            <span class="map-pin__label" data-i18n="map.pin4.title">Community Center</span>
+            <span class="map-pin__tooltip">
+              <strong data-i18n="map.pin4.title">Community Center</strong>
+              <small data-i18n="map.pin4.desc">Volunteer orientation, events, and impact briefings.</small>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow" data-i18n="roadmap.eyebrow">Build-Ready Foundation</p>
+          <h2 data-i18n="roadmap.title">What this demo already proves</h2>
+          <p data-i18n="roadmap.body">A coherent visual identity, responsive composition, multilingual support, and modular page architecture for scaling features.</p>
+        </div>
+        <ul class="checklist">
+          <li data-i18n="roadmap.item1">Responsive design for desktop, tablet, and mobile.</li>
+          <li data-i18n="roadmap.item2">Reusable design system with clear navigation structure.</li>
+          <li data-i18n="roadmap.item3">Trilingual switch with shared translation dictionary.</li>
+          <li data-i18n="roadmap.item4">Placeholder experiences for login, donations, and media.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p data-i18n="footer.copy">© 2026 Aurora Foundation — Demo skeleton for planning and iteration.</p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

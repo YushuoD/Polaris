@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundation Demo | Membership</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/main.css">
+  <script src="../scripts/app.js" defer></script>
+</head>
+<body data-page="membership">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">●</span>
+        <span data-i18n="brand.name">Aurora Foundation</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="membership.html" data-nav="membership" data-i18n="nav.membership">Membership</a>
+        <a href="donate.html" data-nav="donate" data-i18n="nav.donate">Donate</a>
+        <a href="media.html" data-nav="media" data-i18n="nav.media">Media</a>
+        <a href="programs.html" data-nav="programs" data-i18n="nav.programs">Programs</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="zh">中</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="membership.eyebrow">Membership Portal</p>
+        <h1 data-i18n="membership.title">Sign in and manage supporter accounts</h1>
+        <p data-i18n="membership.subtitle">Demo wireframe for authentication, user roles, and personalized member dashboards.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="panel">
+          <h2 data-i18n="membership.loginTitle">Member Sign-In</h2>
+          <form class="form" action="#" method="post">
+            <label>
+              <span data-i18n="membership.emailLabel">Email address</span>
+              <input type="email" data-i18n-placeholder="common.placeholderEmail" placeholder="name@example.org" required>
+            </label>
+            <label>
+              <span data-i18n="membership.passwordLabel">Password</span>
+              <input type="password" data-i18n-placeholder="common.placeholderPassword" placeholder="Enter your password" required>
+            </label>
+            <label>
+              <input type="checkbox">
+              <span data-i18n="membership.remember">Keep me signed in</span>
+            </label>
+            <button class="btn btn-primary" type="submit" data-i18n="membership.loginBtn">Login (Demo)</button>
+          </form>
+        </article>
+
+        <article class="panel">
+          <h2 data-i18n="membership.portalTitle">Portal capabilities in this skeleton</h2>
+          <p style="margin-top: 0.7rem; color: var(--text-soft);" data-i18n="membership.portalDesc">These tiles represent modules ready to connect with your backend and CRM.</p>
+          <div class="card-grid" style="grid-template-columns: 1fr; margin-top: 1rem;">
+            <article class="card">
+              <h3 data-i18n="membership.portalItem1Title">Member Profile</h3>
+              <p data-i18n="membership.portalItem1Desc">Contact details, preferences, volunteer hours, and communication settings.</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="membership.portalItem2Title">Role-Based Access</h3>
+              <p data-i18n="membership.portalItem2Desc">Separate experiences for supporters, coordinators, and admin teams.</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="membership.portalItem3Title">Engagement Timeline</h3>
+              <p data-i18n="membership.portalItem3Desc">A clear history of events attended, donations, and program interactions.</p>
+            </article>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container panel">
+        <h2 data-i18n="membership.joinTitle">Need an account?</h2>
+        <p style="margin: 0.75rem 0 1rem; color: var(--text-soft);" data-i18n="membership.joinDesc">Create a simple onboarding flow for new members, volunteers, or partners.</p>
+        <a class="btn btn-primary" href="#" data-i18n="membership.joinBtn">Create account flow</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p data-i18n="footer.copy">© 2026 Aurora Foundation — Demo skeleton for planning and iteration.</p>
+      <a href="#" class="back-top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

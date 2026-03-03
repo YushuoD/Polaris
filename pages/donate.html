@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foundation Demo | Donate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/main.css">
+  <script src="../scripts/app.js" defer></script>
+</head>
+<body data-page="donate">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">●</span>
+        <span data-i18n="brand.name">Aurora Foundation</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="membership.html" data-nav="membership" data-i18n="nav.membership">Membership</a>
+        <a href="donate.html" data-nav="donate" data-i18n="nav.donate">Donate</a>
+        <a href="media.html" data-nav="media" data-i18n="nav.media">Media</a>
+        <a href="programs.html" data-nav="programs" data-i18n="nav.programs">Programs</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="zh">中</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="donate.eyebrow">Donation Platform</p>
+        <h1 data-i18n="donate.title">Flexible giving channels</h1>
+        <p data-i18n="donate.subtitle">Design-ready placeholders for payment integrations and transparent impact reporting.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 style="margin-bottom: 1rem;" data-i18n="donate.metricsTitle">Live impact metrics (sample)</h2>
+        <div class="grid-3">
+          <article class="metric">
+            <p data-i18n="donate.metric1Label">Monthly supporters</p>
+            <strong>1,240</strong>
+          </article>
+          <article class="metric">
+            <p data-i18n="donate.metric2Label">Recurring donations</p>
+            <strong>$82,400</strong>
+          </article>
+          <article class="metric">
+            <p data-i18n="donate.metric3Label">Projects funded</p>
+            <strong>17</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container grid-2">
+        <article class="panel">
+          <h2 data-i18n="donate.channelsTitle">Available donation channels</h2>
+          <div class="card-grid" style="grid-template-columns: 1fr; margin-top: 1rem;">
+            <article class="card">
+              <h3 data-i18n="donate.channel1Title">Card Payments</h3>
+              <p data-i18n="donate.channel1Desc">Integrate providers such as Stripe, Square, or donor-advised giving tools.</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="donate.channel2Title">Bank Transfer</h3>
+              <p data-i18n="donate.channel2Desc">ACH / wire-ready flow for major gifts, endowments, and sponsorship commitments.</p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="donate.channel3Title">Digital Wallets</h3>
+              <p data-i18n="donate.channel3Desc">Mobile-first giving for campaign moments and event-based fundraising.</p>
+            </article>
+          </div>
+        </article>
+
+        <article class="panel">
+          <h2 data-i18n="donate.formTitle">Quick donation form (demo)</h2>
+          <form class="form" action="#" method="post" style="margin-top: 0.8rem;">
+            <label>
+              <span data-i18n="donate.amountLabel">Donation amount</span>
+              <input type="number" min="1" data-i18n-placeholder="common.placeholderAmount" placeholder="e.g. 100" required>
+            </label>
+            <label>
+              <span data-i18n="donate.frequencyLabel">Frequency</span>
+              <select>
+                <option data-i18n="donate.frequencyOnce">One-time</option>
+                <option data-i18n="donate.frequencyMonthly">Monthly</option>
+                <option data-i18n="donate.frequencyAnnual">Annual</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="donate.methodLabel">Payment method</span>
+              <select>
+                <option data-i18n="donate.methodCard">Card</option>
+                <option data-i18n="donate.methodBank">Bank transfer</option>
+                <option data-i18n="donate.methodWallet">Digital wallet</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="donate.nameLabel">Full name</span>
+              <input type="text" data-i18n-placeholder="common.placeholderName" placeholder="Your full name" required>
+            </label>
+            <label>
+              <span data-i18n="donate.emailLabel">Email address</span>
+              <input type="email" data-i18n-placeholder="common.placeholderEmail" placeholder="name@example.org" required>
+            </label>
+            <button class="btn btn-primary" type="submit" data-i18n="donate.submit">Proceed to secure checkout</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <p data-i18n="footer.copy">© 2026 Aurora Foundation — Demo skeleton for planning and iteration.</p>
+      <a href="#" class="back-top" data-i18n="footer.top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
